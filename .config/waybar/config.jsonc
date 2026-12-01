@@ -166,8 +166,9 @@
 	"justify": "center",
 	"align": 0.5,
         "format": "{percentage_used}% ",
+	"path": "/home",
 	"tooltip": true,
-	"tooltip-format": "{used} out of {total} on /",
+	"tooltip-format": "{used} out of {total} on /\n{used} out of {total} on {path}",
 	"unit": "GiB"
     },
 
