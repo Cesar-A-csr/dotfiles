@@ -1,0 +1,26 @@
+{        
+    // Choose the order of the modules
+    "modules-left": [
+	"custom/power",
+        "sway/workspaces",
+	"sway/window",
+        "sway/scratchpad",
+        "sway/mode"
+    ],
+
+    "modules-center": [
+	"mpris",
+        "clock",
+        "network"
+    ],
+
+    "modules-right": [
+	"disk",
+        "memory",
+        "cpu",
+        "temperature",
+	"battery",
+	"group/utilities",
+        "tray"
+    ]
+}
