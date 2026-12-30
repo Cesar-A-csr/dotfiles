@@ -1,0 +1,7 @@
+// -*- mode: jsonct -*-
+{
+    "include": [
+    	"~/.config/waybar/base.jsonc",
+    	"~/.config/waybar/modules-laptop.jsonc"
+    ]
+}
